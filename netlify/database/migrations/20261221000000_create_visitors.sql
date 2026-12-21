@@ -1,0 +1,4 @@
+CREATE TABLE visitors (
+  id TEXT PRIMARY KEY,
+  first_seen TIMESTAMP NOT NULL DEFAULT NOW()
+);

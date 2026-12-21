@@ -1,0 +1,8 @@
+{
+  "name": "louisbryan.com",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "^2.0.6"
+  }
+}
